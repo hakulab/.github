@@ -10,7 +10,7 @@
 
 - [ ] ...
 
-## Related Issues
+## Related
 
 <!-- Link resolved issues with `Closes #N` and related PRs when useful. -->
 
