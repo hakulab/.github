@@ -4,10 +4,22 @@
 
 ## Issues
 
-Bug reports, feature requests, and design discussions are welcome through GitHub Issues. Search existing issues first, and use the repository's issue forms to provide the context needed to investigate or evaluate your report.
+GitHub Issues are welcome for:
 
-Report security vulnerabilities privately by following the [security policy](SECURITY.md).
+- Bug reports
+- Feature requests
+- Design discussions
+
+Before opening an issue:
+
+- Search existing issues first.
+- Use the repository's issue forms.
+
+## Security
+
+Report vulnerabilities privately under the [security policy](SECURITY.md).
 
 ## Pull Requests
 
-External pull requests are not accepted. If you need custom changes, you are welcome to fork the repository or maintain local patches under its license.
+- External pull requests are not accepted.
+- Fork the repository or maintain local patches under its license if you need custom changes.
